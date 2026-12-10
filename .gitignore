@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# مخرجات محلية إن شغّل الدفتر خارج Drive
+work/
+output/
